@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StinGGame Studio</title>
+<meta name="description" content="StinGGame Studio makes small, calm puzzle games for mobile.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#14132B">
+<meta property="og:title" content="StinGGame Studio">
+<meta property="og:description" content="Small, calm puzzle games for mobile.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huuptag.github.io/">
+<meta property="og:image" content="https://huuptag.github.io/og-image-1200x630.png">
+<style>
+  :root { --ink: #14132B; --honey: #FFC531; --white: #FFFFFF; --smoke: #B9B8D3; --card: #1E1D3D; }
+  * { box-sizing: border-box; }
+  html { background: var(--ink); }
+  body {
+    margin: 0; min-height: 100vh; display: flex; flex-direction: column; align-items: center;
+    padding: 56px 20px 32px; color: var(--white); background: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.5;
+  }
+  main { width: 100%; max-width: 560px; flex: 1; }
+  .logo { display: block; width: 240px; max-width: 70%; height: auto; margin: 0 auto 20px; }
+  .tagline { margin: 0 0 48px; text-align: center; color: var(--smoke); font-size: 1.05rem; }
+  h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  h2 { margin: 0 0 14px; font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--honey); }
+  .game { display: flex; gap: 18px; align-items: flex-start; padding: 20px; background: var(--card); border-radius: 20px; }
+  .game img { width: 88px; height: 88px; border-radius: 20px; flex: none; }
+  .game h3 { margin: 0 0 4px; font-size: 1.2rem; }
+  .game p { margin: 0 0 10px; color: var(--smoke); }
+  .status { display: inline-block; padding: 3px 10px; border-radius: 999px; background: var(--honey); color: var(--ink); font-size: 0.8rem; font-weight: 700; }
+  .links { margin: 12px 0 0; font-size: 0.95rem; }
+  a { color: var(--honey); text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--honey); outline-offset: 3px; border-radius: 4px; }
+  section + section { margin-top: 40px; }
+  .contact p { margin: 0; color: var(--smoke); }
+  footer { margin-top: 56px; color: var(--smoke); font-size: 0.85rem; text-align: center; }
+  @media (max-width: 420px) { .game { flex-direction: column; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>StinGGame Studio</h1>
+  <img class="logo" src="/assets/logo.svg" width="439" height="324" alt="StinGGame Studio">
+  <p class="tagline">Small, calm puzzle games for mobile.</p>
+
+  <section aria-labelledby="games">
+    <h2 id="games">Games</h2>
+    <article class="game">
+      <img src="/assets/hue-next-door-icon.png" width="88" height="88" alt="">
+      <div>
+        <h3>Hue Next Door: Color Logic</h3>
+        <p>A relaxing color logic puzzle with one rule: two pieces that touch must have different colors. 300 pictures cut from colored paper.</p>
+        <span class="status">Android · in closed testing</span>
+        <p class="links"><a href="/stinggame-policy/hue-next-door/">Privacy policy</a></p>
+      </div>
+    </article>
+  </section>
+
+  <section class="contact" aria-labelledby="contact">
+    <h2 id="contact">Contact</h2>
+    <p><a href="mailto:stinggame1701@gmail.com">stinggame1701@gmail.com</a></p>
+  </section>
+</main>
+<footer>© 2026 StinGGame Studio</footer>
+</body>
+</html>
