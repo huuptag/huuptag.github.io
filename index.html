@@ -4,69 +4,173 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BuzzinGG Studio</title>
-<meta name="description" content="BuzzinGG Studio makes small, calm puzzle games for mobile.">
+<meta name="description" content="BuzzinGG Studio makes friendly games that are easy to pick up and hard to put down.">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#14132B">
 <meta property="og:title" content="BuzzinGG Studio">
-<meta property="og:description" content="Small, calm puzzle games for mobile.">
+<meta property="og:description" content="Friendly games, made with care.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://huuptag.github.io/">
-<meta property="og:image" content="https://huuptag.github.io/og-image-1200x630.png">
+<meta property="og:url" content="https://buzzingg.games/">
+<meta property="og:image" content="https://buzzingg.games/og-image-1200x630.png">
+<link rel="preload" href="/assets/fonts/baloo2-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-  :root { --ink: #14132B; --honey: #FFC531; --white: #FFFFFF; --smoke: #B9B8D3; --card: #1E1D3D; }
-  * { box-sizing: border-box; }
-  html { background: var(--ink); }
-  body {
-    margin: 0; min-height: 100vh; display: flex; flex-direction: column; align-items: center;
-    padding: 56px 20px 32px; color: var(--white); background: var(--ink);
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    line-height: 1.5;
+  @font-face { font-family: "Baloo 2"; font-weight: 400 800; font-display: swap; src: url("/assets/fonts/baloo2-latin.woff2") format("woff2"); }
+  @font-face { font-family: "Be Vietnam Pro"; font-weight: 400; font-display: swap; src: url("/assets/fonts/bevietnampro-400-latin.woff2") format("woff2"); }
+  @font-face { font-family: "Be Vietnam Pro"; font-weight: 500; font-display: swap; src: url("/assets/fonts/bevietnampro-500-latin.woff2") format("woff2"); }
+  @font-face { font-family: "Be Vietnam Pro"; font-weight: 600; font-display: swap; src: url("/assets/fonts/bevietnampro-600-latin.woff2") format("woff2"); }
+  :root {
+    --ink: #14132B; --ink-2: #1B1A38; --card: #211F45; --line: #2C2A57;
+    --honey: #FFC531; --honey-deep: #E5A214; --wing: #D6F1FF; --mist: #B9B8D3; --white: #FFFFFF;
+    --comb: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='104' height='180' viewBox='0 0 104 180'%3E%3Cpath d='M52 0v30M52 30L0 60v60l52 30 52-30V60zM52 150v30' fill='none' stroke='%231D1C3D' stroke-width='2'/%3E%3C/svg%3E");
   }
-  main { width: 100%; max-width: 560px; flex: 1; }
-  .logo { display: block; width: 360px; max-width: 86%; height: auto; margin: 0 auto 20px; }
-  .tagline { margin: 0 0 48px; text-align: center; color: var(--smoke); font-size: 1.05rem; }
-  h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  h2 { margin: 0 0 14px; font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--honey); }
-  .game { display: flex; gap: 18px; align-items: flex-start; padding: 20px; background: var(--card); border-radius: 20px; }
-  .game img { width: 88px; height: 88px; border-radius: 20px; flex: none; }
-  .game h3 { margin: 0 0 4px; font-size: 1.2rem; }
-  .game p { margin: 0 0 10px; color: var(--smoke); }
-  .status { display: inline-block; padding: 3px 10px; border-radius: 999px; background: var(--honey); color: var(--ink); font-size: 0.8rem; font-weight: 700; }
-  .links { margin: 12px 0 0; font-size: 0.95rem; }
+  * { box-sizing: border-box; }
+  html { background: var(--ink); scroll-behavior: smooth; }
+  body { margin: 0; color: var(--white); background: var(--ink); line-height: 1.6;
+    font-family: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif; }
+  h1, h2, h3 { font-family: "Baloo 2", system-ui, sans-serif; line-height: 1.1; margin: 0; }
   a { color: var(--honey); text-underline-offset: 3px; }
-  a:focus-visible { outline: 2px solid var(--honey); outline-offset: 3px; border-radius: 4px; }
-  section + section { margin-top: 40px; }
-  .contact p { margin: 0; color: var(--smoke); }
-  footer { margin-top: 56px; color: var(--smoke); font-size: 0.85rem; text-align: center; }
-  @media (max-width: 420px) { .game { flex-direction: column; } }
+  a:focus-visible { outline: 2px solid var(--honey); outline-offset: 3px; border-radius: 6px; }
+  .wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  header { position: sticky; top: 0; z-index: 5; background: rgba(20,19,43,.86); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  header img { height: 38px; width: auto; display: block; }
+  nav { display: flex; gap: 28px; }
+  nav a { color: var(--mist); text-decoration: none; font-weight: 500; font-size: .95rem; }
+  nav a:hover { color: var(--white); }
+
+  .hero { background: var(--comb) center top / 104px 180px, radial-gradient(ellipse at 70% 40%, #25235A 0%, var(--ink) 62%); }
+  .hero .wrap { display: grid; grid-template-columns: 1.15fr .85fr; align-items: center; gap: 24px; padding-top: 72px; padding-bottom: 88px; }
+  .eyebrow { display: inline-block; padding: 4px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--ink-2);
+    color: var(--mist); font-size: .82rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+  .hero h1 { margin-top: 20px; font-size: clamp(2.6rem, 6vw, 4.4rem); font-weight: 800; letter-spacing: -.01em; }
+  .hero h1 em { font-style: normal; color: var(--honey); }
+  .hero p { margin: 18px 0 30px; max-width: 30em; color: var(--mist); font-size: 1.12rem; }
+  .btn { display: inline-block; padding: 13px 26px; border-radius: 999px; font-weight: 600; text-decoration: none; font-size: 1rem; }
+  .btn.primary { background: var(--honey); color: var(--ink); box-shadow: 0 5px 0 var(--honey-deep); }
+  .btn.ghost { color: var(--white); border: 1.5px solid var(--line); margin-left: 12px; }
+  .hero .bee { position: relative; }
+  .hero .bee::before { content: ""; position: absolute; inset: 8% 6%; border-radius: 50%; background: radial-gradient(circle, rgba(255,197,49,.22), transparent 68%); }
+  .hero .bee img { position: relative; width: 100%; max-width: 400px; display: block; margin: 0 auto; }
+
+  section { padding: 80px 0; }
+  .label { color: var(--honey); font-size: .82rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
+  h2 { margin-top: 8px; font-size: clamp(1.9rem, 4vw, 2.6rem); font-weight: 800; }
+
+  .game { margin-top: 36px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding: 40px; border-radius: 32px;
+    background: linear-gradient(160deg, #262452, var(--card)); border: 1px solid var(--line); }
+  .game .head { display: flex; gap: 18px; align-items: center; }
+  .game .head img { width: 84px; height: 84px; border-radius: 20px; }
+  .game h3 { font-size: 1.75rem; font-weight: 700; }
+  .pill { display: inline-block; margin-top: 6px; padding: 3px 12px; border-radius: 999px; background: rgba(255,197,49,.14);
+    color: var(--honey); font-size: .8rem; font-weight: 600; }
+  .game p { color: var(--mist); margin: 22px 0; }
+  .facts { list-style: none; padding: 0; margin: 0 0 28px; display: grid; gap: 10px; }
+  .facts li { display: flex; gap: 12px; align-items: baseline; }
+  .facts b { color: var(--honey); font-family: "Baloo 2", sans-serif; font-size: 1.25rem; min-width: 3.2em; }
+  .facts span { color: var(--white); }
+  .game .links { margin-top: 18px; font-size: .92rem; }
+  .btn.soon { background: var(--ink); color: var(--mist); border: 1.5px dashed var(--line); }
+  .shots { display: flex; gap: 16px; align-items: center; justify-content: center; }
+  .shots img { height: auto; width: 31%; border-radius: 18px; border: 1px solid var(--line); box-shadow: 0 18px 40px rgba(0,0,0,.45); }
+  .shots img:nth-child(2) { width: 36%; }
+  .shots img:first-child { transform: rotate(-3deg); } .shots img:last-child { transform: rotate(3deg); }
+
+  .about { background: var(--ink-2); border-block: 1px solid var(--line); }
+  .values { margin-top: 36px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .value { padding: 28px; border-radius: 24px; background: var(--ink); border: 1px solid var(--line); }
+  .hex { width: 46px; height: 52px; display: grid; place-items: center; margin-bottom: 16px; background: var(--honey); color: var(--ink);
+    font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 1.2rem; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+  .value h3 { font-size: 1.3rem; font-weight: 700; }
+  .value p { margin: 8px 0 0; color: var(--mist); font-size: .97rem; }
+
+  .contact .wrap { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
+  .contact p { color: var(--mist); margin: 12px 0 24px; max-width: 28em; }
+  .contact img { width: 220px; flex: none; }
+
+  footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--mist); font-size: .88rem; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  footer a { color: var(--mist); }
+
+  @media (max-width: 760px) {
+    nav { gap: 18px; } header img { height: 30px; }
+    .hero .wrap { grid-template-columns: 1fr; padding-top: 40px; padding-bottom: 56px; text-align: center; }
+    .hero p { margin-inline: auto; } .hero .bee { order: -1; } .hero .bee img { max-width: 220px; }
+    .btn.ghost { display: none; }
+    section { padding: 56px 0; }
+    .game { grid-template-columns: 1fr; padding: 24px; gap: 28px; border-radius: 24px; }
+    .game h3 { font-size: 1.4rem; } .game .head img { width: 68px; height: 68px; border-radius: 16px; }
+    .values { grid-template-columns: 1fr; }
+    .contact .wrap { flex-direction: column-reverse; text-align: center; } .contact img { width: 150px; }
+    .contact p { margin-inline: auto; }
+  }
 </style>
 </head>
 <body>
-<main>
-  <h1>BuzzinGG Studio</h1>
-  <img class="logo" src="/assets/logo.png" width="1200" height="321" alt="BuzzinGG Studio">
-  <p class="tagline">Small, calm puzzle games for mobile.</p>
+<header><div class="wrap">
+  <a href="#top"><img src="/assets/logo.png" width="1200" height="321" alt="BuzzinGG Studio"></a>
+  <nav><a href="#games">Games</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div></header>
 
-  <section aria-labelledby="games">
-    <h2 id="games">Games</h2>
-    <article class="game">
-      <img src="/assets/hue-next-door-icon.png" width="88" height="88" alt="">
-      <div>
-        <h3>Hue Next Door: Color Logic</h3>
-        <p>A relaxing color logic puzzle with one rule: two pieces that touch must have different colors. 300 pictures cut from colored paper.</p>
-        <span class="status">Android · in closed testing</span>
-        <p class="links"><a href="/stinggame-policy/hue-next-door/">Privacy policy</a></p>
+<div class="hero" id="top"><div class="wrap">
+  <div>
+    <span class="eyebrow">Indie game studio</span>
+    <h1>Friendly games, <em>made with care.</em></h1>
+    <p>BuzzinGG Studio makes games that are easy to pick up and hard to put down. Every one is made to end with a GG.</p>
+    <a class="btn primary" href="#games">See our games</a><a class="btn ghost" href="#contact">Say hello</a>
+  </div>
+  <div class="bee"><img src="/assets/bee-wave.svg" alt="The BuzzinGG bee waves"></div>
+</div></div>
+
+<section id="games"><div class="wrap">
+  <span class="label">Games</span>
+  <h2>Our first game</h2>
+  <article class="game">
+    <div>
+      <div class="head">
+        <img src="/assets/hue-next-door-icon.png" alt="">
+        <div><h3>Hue Next Door: Color Logic</h3><span class="pill">Android · in closed testing</span></div>
       </div>
-    </article>
-  </section>
+      <p>A relaxing color logic puzzle with one rule: two pieces that touch must have different colors.</p>
+      <ul class="facts">
+        <li><b>300</b><span>pictures cut from colored paper</span></li>
+        <li><b>30</b><span>themes, from the sea to dinosaurs</span></li>
+        <li><b>1</b><span>rule to learn, in one minute</span></li>
+      </ul>
+      <span class="btn soon">Coming soon to Google Play</span>
+      <p class="links"><a href="/stinggame-policy/hue-next-door/">Privacy policy</a></p>
+    </div>
+    <div class="shots">
+      <img loading="lazy" width="540" height="960" src="/assets/shot-01_rule.jpg" alt="The one rule of the game">
+      <img loading="lazy" width="540" height="960" src="/assets/shot-02_solving.jpg" alt="A puzzle in progress">
+      <img loading="lazy" width="540" height="960" src="/assets/shot-07_theme.jpg" alt="A theme page of the notebook">
+    </div>
+  </article>
+</div></section>
 
-  <section class="contact" aria-labelledby="contact">
-    <h2 id="contact">Contact</h2>
-    <p><a href="mailto:stinggame1701@gmail.com">stinggame1701@gmail.com</a></p>
-  </section>
-</main>
-<footer>© 2026 BuzzinGG Studio</footer>
+<section class="about" id="about"><div class="wrap">
+  <span class="label">About</span>
+  <h2>How we make games</h2>
+  <div class="values">
+    <div class="value"><div class="hex">1</div><h3>Easy to pick up</h3><p>You learn the game by playing it. There are no long manuals.</p></div>
+    <div class="value"><div class="hex">2</div><h3>Made with care</h3><p>We are a small studio. We polish each game before we release it.</p></div>
+    <div class="value"><div class="hex">GG</div><h3>Ends with a GG</h3><p>A good game leaves you happy that you played. That is our goal.</p></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <span class="label">Contact</span>
+    <h2>Say hello</h2>
+    <p>Questions, feedback, or a bug to report? Send us an email. We read every message.</p>
+    <a class="btn primary" href="mailto:stinggame1701@gmail.com">stinggame1701@gmail.com</a>
+  </div>
+  <img src="/assets/bee-celebrate.svg" alt="">
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 BuzzinGG Studio</span><span><a href="/stinggame-policy/hue-next-door/">Privacy policy</a></span></div></footer>
 </body>
 </html>
