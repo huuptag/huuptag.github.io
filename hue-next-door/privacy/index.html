@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hue Next Door — Privacy Policy</title>
+<meta name="description" content="The privacy policy of Hue Next Door, a color logic puzzle by BuzzinGG Studio.">
+<link rel="canonical" href="https://buzzingg.games/hue-next-door/privacy/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#14132B">
+<meta property="og:title" content="Hue Next Door — Privacy Policy">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://buzzingg.games/hue-next-door/privacy/">
+<meta property="og:image" content="https://buzzingg.games/og-image-1200x630.png">
+<link rel="preload" href="/assets/fonts/baloo2-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  /* The Latin and Vietnamese subsets have different unicode ranges, so the browser loads a file only when the page needs it. */
+  @font-face { font-family: "Baloo 2"; font-weight: 400 800; font-display: swap; src: url("/assets/fonts/baloo2-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: "Baloo 2"; font-weight: 400 800; font-display: swap; src: url("/assets/fonts/baloo2-vietnamese.woff2") format("woff2");
+    unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+  @font-face { font-family: "Be Vietnam Pro"; font-weight: 400; font-display: swap; src: url("/assets/fonts/bevietnampro-400-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: "Be Vietnam Pro"; font-weight: 400; font-display: swap; src: url("/assets/fonts/bevietnampro-400-vietnamese.woff2") format("woff2");
+    unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+  @font-face { font-family: "Be Vietnam Pro"; font-weight: 600; font-display: swap; src: url("/assets/fonts/bevietnampro-600-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: "Be Vietnam Pro"; font-weight: 600; font-display: swap; src: url("/assets/fonts/bevietnampro-600-vietnamese.woff2") format("woff2");
+    unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+  :root {
+    --ink: #14132B; --ink-2: #1B1A38; --card: #211F45; --line: #2C2A57;
+    --honey: #FFC531; --honey-deep: #E5A214; --mist: #B9B8D3; --text: #E9E8F5; --white: #FFFFFF;
+    --comb: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='104' height='180' viewBox='0 0 104 180'%3E%3Cpath d='M52 0v30M52 30L0 60v60l52 30 52-30V60zM52 150v30' fill='none' stroke='%231D1C3D' stroke-width='2'/%3E%3C/svg%3E");
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--ink); scroll-behavior: smooth; scroll-padding-top: 88px; }
+  body { margin: 0; color: var(--text); background: var(--ink); line-height: 1.7;
+    font-family: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif; }
+  h1, h2, h3 { font-family: "Baloo 2", system-ui, sans-serif; line-height: 1.15; margin: 0; color: var(--white); }
+  a { color: var(--honey); text-underline-offset: 3px; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--honey); outline-offset: 3px; border-radius: 6px; }
+  .wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  header { position: sticky; top: 0; z-index: 5; background: rgba(20,19,43,.86); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 68px; }
+  header img { height: 38px; width: auto; display: block; }
+  .lang { display: flex; padding: 4px; border-radius: 999px; background: var(--ink-2); border: 1px solid var(--line); }
+  .lang a { padding: 5px 16px; border-radius: 999px; color: var(--mist); text-decoration: none; font-weight: 600; font-size: .9rem; white-space: nowrap; }
+  .lang a:hover { color: var(--white); }
+
+  /* One language shows at a time. Without JavaScript the page shows the two languages. */
+  html[data-lang="en"] main[lang="vi"], html[data-lang="vi"] main[lang="en"] { display: none; }
+  html[data-lang="en"] .lang a[href="#en"], html[data-lang="vi"] .lang a[href="#vi"] { background: var(--honey); color: var(--ink); }
+
+  .hero { background: var(--comb) center top / 104px 180px, radial-gradient(ellipse at 70% 40%, #25235A 0%, var(--ink) 62%);
+    border-bottom: 1px solid var(--line); }
+  .hero .wrap { padding-top: 56px; padding-bottom: 56px; }
+  .hero .head { display: flex; align-items: center; gap: 22px; }
+  .hero .head img { width: 96px; height: 96px; border-radius: 22px; flex: none; box-shadow: 0 14px 34px rgba(0,0,0,.45); }
+  .label { color: var(--honey); font-size: .82rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
+  .hero h1 { margin-top: 4px; font-size: clamp(2.1rem, 5.4vw, 3.4rem); font-weight: 800; letter-spacing: -.01em; }
+  .date { display: inline-block; margin-top: 12px; padding: 4px 14px; border-radius: 999px; border: 1px solid var(--line);
+    background: var(--ink-2); color: var(--mist); font-size: .88rem; font-weight: 600; }
+  .intro { margin: 28px 0 0; max-width: 46em; color: var(--mist); font-size: 1.08rem; }
+  .glance { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .glance li { display: flex; gap: 14px; align-items: flex-start; padding: 18px 20px; border-radius: 20px;
+    background: rgba(27,26,56,.88); border: 1px solid var(--line); font-size: .95rem; line-height: 1.5; }
+  .glance b { display: block; color: var(--white); font-family: "Baloo 2", system-ui, sans-serif; font-size: 1.12rem; line-height: 1.25; margin-bottom: 2px; }
+  .glance div span { color: var(--mist); }
+  .hex { width: 34px; height: 38px; flex: none; display: grid; place-items: center; background: var(--honey); color: var(--ink);
+    font-family: "Baloo 2", system-ui, sans-serif; font-weight: 800; font-size: 1rem;
+    clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+
+  .doc { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 56px; padding-top: 56px; padding-bottom: 88px; align-items: start; }
+  .toc { position: sticky; top: 96px; padding: 20px; border-radius: 20px; background: var(--ink-2); border: 1px solid var(--line); }
+  .toc ol { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 2px; counter-reset: toc; }
+  .toc li { counter-increment: toc; }
+  .toc a { display: flex; gap: 10px; padding: 6px 8px; border-radius: 10px; color: var(--mist); text-decoration: none; font-size: .92rem; line-height: 1.4; }
+  .toc a::before { content: counter(toc); color: var(--honey); font-weight: 600; min-width: 1em; }
+  .toc a:hover { background: var(--card); color: var(--white); }
+
+  article section { padding: 0 0 36px; margin: 0 0 36px; border-bottom: 1px solid var(--line); }
+  article section:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+  article h2 { display: flex; align-items: center; gap: 14px; font-size: 1.55rem; font-weight: 700; margin-bottom: 14px; }
+  article p { margin: 0 0 14px; max-width: 46em; }
+  article p:last-child { margin-bottom: 0; }
+  article ul { margin: 0 0 14px; padding: 0; list-style: none; display: grid; gap: 8px; max-width: 46em; }
+  article ul li { position: relative; padding-left: 24px; }
+  article ul li::before { content: ""; position: absolute; left: 2px; top: .58em; width: 10px; height: 11px; background: var(--honey);
+    clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+
+  table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 4px 0 18px; font-size: .95rem; line-height: 1.5;
+    border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--ink-2); }
+  th, td { padding: 12px 16px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+  tr:last-child td { border-bottom: 0; }
+  th { background: var(--card); color: var(--honey); font-size: .8rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+  td:first-child { color: var(--white); font-weight: 600; width: 52%; }
+  td:last-child { color: var(--mist); }
+
+  .contact { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 24px 28px; border-radius: 24px;
+    background: linear-gradient(160deg, #262452, var(--card)); border: 1px solid var(--line); }
+  .contact p { margin: 0; color: var(--mist); }
+  .contact strong { display: block; color: var(--white); font-family: "Baloo 2", system-ui, sans-serif; font-size: 1.25rem; }
+  .btn { display: inline-block; padding: 12px 24px; border-radius: 999px; font-weight: 600; text-decoration: none; white-space: nowrap;
+    background: var(--honey); color: var(--ink); box-shadow: 0 5px 0 var(--honey-deep); }
+
+  footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--mist); font-size: .88rem; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  footer a { color: var(--mist); }
+
+  @media (max-width: 860px) {
+    header img { height: 30px; }
+    .lang a { padding: 5px 12px; font-size: .85rem; }
+    .hero .wrap { padding-top: 36px; padding-bottom: 40px; }
+    .hero .label { font-size: .72rem; letter-spacing: .1em; }
+    .hero .head { gap: 16px; } .hero .head img { width: 72px; height: 72px; border-radius: 17px; }
+    .intro { font-size: 1rem; }
+    .glance { grid-template-columns: 1fr; gap: 10px; margin-top: 24px; }
+    .doc { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-top: 32px; padding-bottom: 56px; }
+    .toc { position: static; }
+    article h2 { font-size: 1.35rem; }
+    /* Each table row becomes a card. */
+    table, tbody, tr, td { display: block; }
+    table { border: 0; background: none; border-radius: 0; }
+    tr:first-child { display: none; }
+    tr { margin-bottom: 10px; padding: 14px 16px; border-radius: 16px; background: var(--ink-2); border: 1px solid var(--line); }
+    td, td:first-child { width: auto; padding: 0; border: 0; }
+    td:last-child { margin-top: 4px; }
+    .contact { flex-direction: column; align-items: flex-start; padding: 22px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  @media print {
+    header, .toc, .lang, footer { display: none; }
+    html, body, .hero { background: #fff; color: #000; }
+    h1, h2, h3, .glance b, td:first-child, .contact strong { color: #000; }
+    .doc { display: block; }
+  }
+</style>
+<script>
+  // Pick the language before the first paint: the URL fragment first, then the language of the browser.
+  (function () {
+    var root = document.documentElement;
+    function fromHash() {
+      var m = /^#(en|vi)(-|$)/.exec(location.hash);
+      return m ? m[1] : null;
+    }
+    function apply(lang) {
+      root.dataset.lang = lang;
+      root.lang = lang;
+      document.title = lang === "vi" ? "Hue Next Door — Chính sách quyền riêng tư" : "Hue Next Door — Privacy Policy";
+    }
+    apply(fromHash() || (/^vi\b/i.test(navigator.language || "") ? "vi" : "en"));
+    window.addEventListener("hashchange", function () {
+      var lang = fromHash();
+      if (!lang) return;
+      apply(lang);
+      var target = document.getElementById(location.hash.slice(1));
+      if (location.hash.length === 3) window.scrollTo(0, 0);
+      else if (target) target.scrollIntoView({ behavior: "instant" });
+    });
+    // A link to one section (for example #vi-3) must open at that section, also in a background tab.
+    document.addEventListener("DOMContentLoaded", function () {
+      var target = location.hash.length > 3 && document.getElementById(location.hash.slice(1));
+      if (target) target.scrollIntoView({ behavior: "instant" });
+    });
+  })();
+</script>
+</head>
+<body>
+<header><div class="wrap">
+  <a href="/"><img src="/assets/logo.png" width="1200" height="321" alt="BuzzinGG Studio"></a>
+  <nav class="lang" aria-label="Language"><a href="#en" lang="en" hreflang="en">English</a><a href="#vi" lang="vi" hreflang="vi">Tiếng Việt</a></nav>
+</div></header>
+
+<!-- ======================= English ======================= -->
+<main id="en" lang="en">
+<div class="hero"><div class="wrap">
+  <div class="head">
+    <img src="/assets/hue-next-door-icon.png" width="256" height="256" alt="">
+    <div>
+      <span class="label">Privacy policy</span>
+      <h1>Hue Next Door</h1>
+      <span class="date">Effective date: 22 December 2026</span>
+    </div>
+  </div>
+  <p class="intro">Hue Next Door ("the game") is a logic coloring puzzle for Android by BuzzinGG Studio ("we"; the name of the studio was StinGGame Studio before). This policy tells you what data the game uses and why.</p>
+  <ul class="glance">
+    <li><span class="hex">1</span><div><b>No accounts</b><span>The game has no player accounts and no servers of its own.</span></div></li>
+    <li><span class="hex">2</span><div><b>Progress stays with you</b><span>Your progress and settings stay on your device.</span></div></li>
+    <li><span class="hex">3</span><div><b>Ads from Google AdMob</b><span>The ad SDK starts after you solve 9 different puzzles.</span></div></li>
+  </ul>
+</div></div>
+
+<div class="wrap doc">
+  <nav class="toc" aria-label="Contents">
+    <span class="label">Contents</span>
+    <ol>
+      <li><a href="#en-1">Data that stays on your device</a></li>
+      <li><a href="#en-2">Advertising (Google AdMob)</a></li>
+      <li><a href="#en-3">Permissions</a></li>
+      <li><a href="#en-4">Children</a></li>
+      <li><a href="#en-5">Your rights and data deletion</a></li>
+      <li><a href="#en-6">Changes to this policy</a></li>
+      <li><a href="#en-7">Contact</a></li>
+    </ol>
+  </nav>
+
+  <article>
+    <section id="en-1">
+      <h2><span class="hex">1</span>Data that stays on your device</h2>
+      <p>The game has no player accounts and no servers of its own. The game keeps these data only on your device:</p>
+      <ul>
+        <li>Your progress: the puzzles that you solved, and the puzzles that you started.</li>
+        <li>Your settings: sound, music, vibration, language, background and music track.</li>
+      </ul>
+      <p>We do not receive these data. When you uninstall the game or clear its data, Android deletes them.</p>
+    </section>
+
+    <section id="en-2">
+      <h2><span class="hex">2</span>Advertising (Google AdMob)</h2>
+      <p>The game shows interstitial ads from Google AdMob. The game does not start the ad SDK before you solve 9 different puzzles. After that, the Google Mobile Ads SDK and the Google User Messaging Platform (UMP) SDK can collect and share these data with Google:</p>
+      <table>
+        <tr><th>Data</th><th>Purpose</th></tr>
+        <tr><td>Device identifiers, for example the Android advertising ID</td><td>Advertising, ad measurement, fraud prevention</td></tr>
+        <tr><td>Approximate location, from your IP address</td><td>Advertising, legal consent requirements</td></tr>
+        <tr><td>App interactions with ads, for example ad views and taps</td><td>Advertising, analytics, fraud prevention</td></tr>
+        <tr><td>Diagnostics, for example crash logs and performance data of the ad SDK</td><td>Analytics, fraud prevention</td></tr>
+      </table>
+      <p>The data goes to Google in encrypted form. Google uses the data under its own policy: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
+      <p>If you are in the European Economic Area, the United Kingdom or Switzerland, the game asks for your consent before it loads ads. To change your choice, open Settings and tap "Privacy". The game then shows the consent form again.</p>
+      <p>You can reset or delete your advertising ID in the Android settings of your device (Settings &gt; Privacy &gt; Ads, or Settings &gt; Google &gt; Ads).</p>
+    </section>
+
+    <section id="en-3">
+      <h2><span class="hex">3</span>Permissions</h2>
+      <ul>
+        <li>Internet and network state: to load ads.</li>
+        <li>Vibration: for short pulses when you color a piece. You can turn vibration off in Settings.</li>
+        <li>Advertising ID: for ads (see section 2).</li>
+      </ul>
+    </section>
+
+    <section id="en-4">
+      <h2><span class="hex">4</span>Children</h2>
+      <p>The game is not directed to children under 13. We do not knowingly collect personal data from children under 13. If you think that a child gave us personal data, contact us. We will delete the data.</p>
+    </section>
+
+    <section id="en-5">
+      <h2><span class="hex">5</span>Your rights and data deletion</h2>
+      <p>We do not keep personal data about you, so we have no data to give you or to delete. To delete the data on your device, uninstall the game or clear its data in the Android settings. For the data that Google collects through ads, use the Google controls in section 2.</p>
+    </section>
+
+    <section id="en-6">
+      <h2><span class="hex">6</span>Changes to this policy</h2>
+      <p>If we change this policy, we will update this page and the effective date above.</p>
+    </section>
+
+    <section id="en-7">
+      <h2><span class="hex">7</span>Contact</h2>
+      <div class="contact">
+        <p><strong>BuzzinGG Studio</strong>Questions about this policy? Send us an email.</p>
+        <a class="btn" href="mailto:hello@buzzingg.games">hello@buzzingg.games</a>
+      </div>
+    </section>
+  </article>
+</div>
+</main>
+
+<!-- ======================= Tiếng Việt ======================= -->
+<main id="vi" lang="vi">
+<div class="hero"><div class="wrap">
+  <div class="head">
+    <img src="/assets/hue-next-door-icon.png" width="256" height="256" alt="">
+    <div>
+      <span class="label">Chính sách quyền riêng tư</span>
+      <h1>Hue Next Door</h1>
+      <span class="date">Ngày có hiệu lực: 22/12/2026</span>
+    </div>
+  </div>
+  <p class="intro">Hue Next Door ("game") là game câu đố logic tô màu trên Android của BuzzinGG Studio ("chúng tôi"; tên cũ của studio là StinGGame Studio). Chính sách này cho biết game dùng dữ liệu nào và vì sao.</p>
+  <ul class="glance">
+    <li><span class="hex">1</span><div><b>Không có tài khoản</b><span>Game không có tài khoản người chơi và không có máy chủ riêng.</span></div></li>
+    <li><span class="hex">2</span><div><b>Tiến độ ở trên máy bạn</b><span>Tiến độ và cài đặt chỉ nằm trên máy của bạn.</span></div></li>
+    <li><span class="hex">3</span><div><b>Quảng cáo của Google AdMob</b><span>SDK quảng cáo chỉ bật sau khi bạn giải 9 tranh khác nhau.</span></div></li>
+  </ul>
+</div></div>
+
+<div class="wrap doc">
+  <nav class="toc" aria-label="Mục lục">
+    <span class="label">Mục lục</span>
+    <ol>
+      <li><a href="#vi-1">Dữ liệu chỉ nằm trên máy của bạn</a></li>
+      <li><a href="#vi-2">Quảng cáo (Google AdMob)</a></li>
+      <li><a href="#vi-3">Quyền</a></li>
+      <li><a href="#vi-4">Trẻ em</a></li>
+      <li><a href="#vi-5">Quyền của bạn và việc xoá dữ liệu</a></li>
+      <li><a href="#vi-6">Thay đổi chính sách</a></li>
+      <li><a href="#vi-7">Liên hệ</a></li>
+    </ol>
+  </nav>
+
+  <article>
+    <section id="vi-1">
+      <h2><span class="hex">1</span>Dữ liệu chỉ nằm trên máy của bạn</h2>
+      <p>Game không có tài khoản người chơi và không có máy chủ riêng. Game chỉ giữ các dữ liệu sau trên máy của bạn:</p>
+      <ul>
+        <li>Tiến độ: các tranh bạn đã giải và các tranh bạn đang chơi dở.</li>
+        <li>Cài đặt: âm thanh, nhạc, rung, ngôn ngữ, ảnh nền và bài nhạc.</li>
+      </ul>
+      <p>Chúng tôi không nhận các dữ liệu này. Khi bạn gỡ game hoặc xoá dữ liệu của game, Android xoá chúng.</p>
+    </section>
+
+    <section id="vi-2">
+      <h2><span class="hex">2</span>Quảng cáo (Google AdMob)</h2>
+      <p>Game hiện quảng cáo xen kẽ của Google AdMob. Game chỉ bật SDK quảng cáo sau khi bạn giải 9 tranh khác nhau. Sau đó, Google Mobile Ads SDK và Google User Messaging Platform (UMP) SDK có thể thu và chia sẻ các dữ liệu sau với Google:</p>
+      <table>
+        <tr><th>Dữ liệu</th><th>Mục đích</th></tr>
+        <tr><td>Mã thiết bị, ví dụ mã quảng cáo Android</td><td>Quảng cáo, đo lường quảng cáo, chống gian lận</td></tr>
+        <tr><td>Vị trí gần đúng, suy ra từ địa chỉ IP</td><td>Quảng cáo, yêu cầu pháp lý về sự đồng ý</td></tr>
+        <tr><td>Tương tác với quảng cáo, ví dụ lượt xem và lượt chạm</td><td>Quảng cáo, phân tích, chống gian lận</td></tr>
+        <tr><td>Dữ liệu chẩn đoán, ví dụ nhật ký lỗi và hiệu năng của SDK quảng cáo</td><td>Phân tích, chống gian lận</td></tr>
+      </table>
+      <p>Dữ liệu được mã hoá khi gửi tới Google. Google dùng dữ liệu theo chính sách của Google: <a href="https://policies.google.com/technologies/partner-sites?hl=vi">Cách Google sử dụng thông tin từ các trang web hoặc ứng dụng sử dụng dịch vụ của Google</a>.</p>
+      <p>Nếu bạn ở Khu vực Kinh tế Châu Âu, Vương quốc Anh hoặc Thuỵ Sĩ, game hỏi sự đồng ý của bạn trước khi tải quảng cáo. Để đổi lựa chọn, mở Cài đặt và chạm "Quyền riêng tư". Game sẽ hiện lại hộp đồng ý.</p>
+      <p>Bạn có thể đặt lại hoặc xoá mã quảng cáo trong phần cài đặt Android của máy (Cài đặt &gt; Quyền riêng tư &gt; Quảng cáo, hoặc Cài đặt &gt; Google &gt; Quảng cáo).</p>
+    </section>
+
+    <section id="vi-3">
+      <h2><span class="hex">3</span>Quyền</h2>
+      <ul>
+        <li>Internet và trạng thái mạng: để tải quảng cáo.</li>
+        <li>Rung: để rung nhẹ khi bạn tô một mảnh. Bạn có thể tắt rung trong Cài đặt.</li>
+        <li>Mã quảng cáo: cho quảng cáo (xem mục 2).</li>
+      </ul>
+    </section>
+
+    <section id="vi-4">
+      <h2><span class="hex">4</span>Trẻ em</h2>
+      <p>Game không hướng tới trẻ em dưới 13 tuổi. Chúng tôi không cố ý thu dữ liệu cá nhân của trẻ em dưới 13 tuổi. Nếu bạn cho rằng một trẻ em đã gửi dữ liệu cá nhân cho chúng tôi, hãy liên hệ. Chúng tôi sẽ xoá dữ liệu đó.</p>
+    </section>
+
+    <section id="vi-5">
+      <h2><span class="hex">5</span>Quyền của bạn và việc xoá dữ liệu</h2>
+      <p>Chúng tôi không giữ dữ liệu cá nhân của bạn. Vì vậy chúng tôi không có dữ liệu để gửi cho bạn hoặc để xoá. Để xoá dữ liệu trên máy, hãy gỡ game hoặc xoá dữ liệu của game trong cài đặt Android. Với dữ liệu Google thu qua quảng cáo, hãy dùng các tuỳ chọn của Google ở mục 2.</p>
+    </section>
+
+    <section id="vi-6">
+      <h2><span class="hex">6</span>Thay đổi chính sách</h2>
+      <p>Nếu chúng tôi đổi chính sách này, chúng tôi sẽ cập nhật trang này và ngày có hiệu lực ở trên.</p>
+    </section>
+
+    <section id="vi-7">
+      <h2><span class="hex">7</span>Liên hệ</h2>
+      <div class="contact">
+        <p><strong>BuzzinGG Studio</strong>Bạn có câu hỏi về chính sách này? Hãy gửi email cho chúng tôi.</p>
+        <a class="btn" href="mailto:hello@buzzingg.games">hello@buzzingg.games</a>
+      </div>
+    </section>
+  </article>
+</div>
+</main>
+
+<footer><div class="wrap"><span>© 2026 BuzzinGG Studio</span><span><a href="/">buzzingg.games</a></span></div></footer>
+</body>
+</html>
