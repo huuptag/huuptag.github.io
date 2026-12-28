@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hue Next Door — Support</title>
+<meta name="description" content="Help and contact for Hue Next Door, a color logic puzzle by BuzzinGG Studio.">
+<link rel="canonical" href="https://buzzingg.games/hue-next-door/support/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#14132B">
+<meta property="og:title" content="Hue Next Door — Support">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://buzzingg.games/hue-next-door/support/">
+<meta property="og:image" content="https://buzzingg.games/og-image-1200x630.png">
+<link rel="preload" href="/assets/fonts/baloo2-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  /* The Latin and Vietnamese subsets have different unicode ranges, so the browser loads a file only when the page needs it. */
+  @font-face { font-family: "Baloo 2"; font-weight: 400 800; font-display: swap; src: url("/assets/fonts/baloo2-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: "Baloo 2"; font-weight: 400 800; font-display: swap; src: url("/assets/fonts/baloo2-vietnamese.woff2") format("woff2");
+    unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+  @font-face { font-family: "Be Vietnam Pro"; font-weight: 400; font-display: swap; src: url("/assets/fonts/bevietnampro-400-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: "Be Vietnam Pro"; font-weight: 400; font-display: swap; src: url("/assets/fonts/bevietnampro-400-vietnamese.woff2") format("woff2");
+    unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+  @font-face { font-family: "Be Vietnam Pro"; font-weight: 600; font-display: swap; src: url("/assets/fonts/bevietnampro-600-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: "Be Vietnam Pro"; font-weight: 600; font-display: swap; src: url("/assets/fonts/bevietnampro-600-vietnamese.woff2") format("woff2");
+    unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+  :root {
+    --ink: #14132B; --ink-2: #1B1A38; --card: #211F45; --line: #2C2A57;
+    --honey: #FFC531; --honey-deep: #E5A214; --mist: #B9B8D3; --text: #E9E8F5; --white: #FFFFFF;
+    --comb: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='104' height='180' viewBox='0 0 104 180'%3E%3Cpath d='M52 0v30M52 30L0 60v60l52 30 52-30V60zM52 150v30' fill='none' stroke='%231D1C3D' stroke-width='2'/%3E%3C/svg%3E");
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--ink); scroll-behavior: smooth; scroll-padding-top: 88px; }
+  body { margin: 0; color: var(--text); background: var(--ink); line-height: 1.7;
+    font-family: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif; }
+  h1, h2, h3 { font-family: "Baloo 2", system-ui, sans-serif; line-height: 1.15; margin: 0; color: var(--white); }
+  a { color: var(--honey); text-underline-offset: 3px; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--honey); outline-offset: 3px; border-radius: 6px; }
+  .wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  header { position: sticky; top: 0; z-index: 5; background: rgba(20,19,43,.86); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 68px; }
+  header img { height: 38px; width: auto; display: block; }
+  .lang { display: flex; padding: 4px; border-radius: 999px; background: var(--ink-2); border: 1px solid var(--line); }
+  .lang a { padding: 5px 16px; border-radius: 999px; color: var(--mist); text-decoration: none; font-weight: 600; font-size: .9rem; white-space: nowrap; }
+  .lang a:hover { color: var(--white); }
+
+  /* One language shows at a time. Without JavaScript the page shows the two languages. */
+  html[data-lang="en"] main[lang="vi"], html[data-lang="vi"] main[lang="en"] { display: none; }
+  html[data-lang="en"] .lang a[href="#en"], html[data-lang="vi"] .lang a[href="#vi"] { background: var(--honey); color: var(--ink); }
+
+  .hero { background: var(--comb) center top / 104px 180px, radial-gradient(ellipse at 70% 40%, #25235A 0%, var(--ink) 62%);
+    border-bottom: 1px solid var(--line); }
+  .hero .wrap { padding-top: 56px; padding-bottom: 56px; }
+  .hero .head { display: flex; align-items: center; gap: 22px; }
+  .hero .head img { width: 96px; height: 96px; border-radius: 22px; flex: none; box-shadow: 0 14px 34px rgba(0,0,0,.45); }
+  .label { color: var(--honey); font-size: .82rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
+  .hero h1 { margin-top: 4px; font-size: clamp(2.1rem, 5.4vw, 3.4rem); font-weight: 800; letter-spacing: -.01em; }
+  .date { display: inline-block; margin-top: 12px; padding: 4px 14px; border-radius: 999px; border: 1px solid var(--line);
+    background: var(--ink-2); color: var(--mist); font-size: .88rem; font-weight: 600; }
+  .intro { margin: 28px 0 0; max-width: 46em; color: var(--mist); font-size: 1.08rem; }
+  .glance { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .glance li { display: flex; gap: 14px; align-items: flex-start; padding: 18px 20px; border-radius: 20px;
+    background: rgba(27,26,56,.88); border: 1px solid var(--line); font-size: .95rem; line-height: 1.5; }
+  .glance b { display: block; color: var(--white); font-family: "Baloo 2", system-ui, sans-serif; font-size: 1.12rem; line-height: 1.25; margin-bottom: 2px; }
+  .glance div span { color: var(--mist); }
+  .hex { width: 34px; height: 38px; flex: none; display: grid; place-items: center; background: var(--honey); color: var(--ink);
+    font-family: "Baloo 2", system-ui, sans-serif; font-weight: 800; font-size: 1rem;
+    clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+
+  .doc { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 56px; padding-top: 56px; padding-bottom: 88px; align-items: start; }
+  .toc { position: sticky; top: 96px; padding: 20px; border-radius: 20px; background: var(--ink-2); border: 1px solid var(--line); }
+  .toc ol { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 2px; counter-reset: toc; }
+  .toc li { counter-increment: toc; }
+  .toc a { display: flex; gap: 10px; padding: 6px 8px; border-radius: 10px; color: var(--mist); text-decoration: none; font-size: .92rem; line-height: 1.4; }
+  .toc a::before { content: counter(toc); color: var(--honey); font-weight: 600; min-width: 1em; }
+  .toc a:hover { background: var(--card); color: var(--white); }
+
+  article section { padding: 0 0 36px; margin: 0 0 36px; border-bottom: 1px solid var(--line); }
+  article section:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+  article h2 { display: flex; align-items: center; gap: 14px; font-size: 1.55rem; font-weight: 700; margin-bottom: 14px; }
+  article p { margin: 0 0 14px; max-width: 46em; }
+  article p:last-child { margin-bottom: 0; }
+  article ul { margin: 0 0 14px; padding: 0; list-style: none; display: grid; gap: 8px; max-width: 46em; }
+  article ul li { position: relative; padding-left: 24px; }
+  article ul li::before { content: ""; position: absolute; left: 2px; top: .58em; width: 10px; height: 11px; background: var(--honey);
+    clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+
+  table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 4px 0 18px; font-size: .95rem; line-height: 1.5;
+    border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--ink-2); }
+  th, td { padding: 12px 16px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+  tr:last-child td { border-bottom: 0; }
+  th { background: var(--card); color: var(--honey); font-size: .8rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+  td:first-child { color: var(--white); font-weight: 600; width: 52%; }
+  td:last-child { color: var(--mist); }
+
+  .contact { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 24px 28px; border-radius: 24px;
+    background: linear-gradient(160deg, #262452, var(--card)); border: 1px solid var(--line); }
+  .contact p { margin: 0; color: var(--mist); }
+  .contact strong { display: block; color: var(--white); font-family: "Baloo 2", system-ui, sans-serif; font-size: 1.25rem; }
+  .btn { display: inline-block; padding: 12px 24px; border-radius: 999px; font-weight: 600; text-decoration: none; white-space: nowrap;
+    background: var(--honey); color: var(--ink); box-shadow: 0 5px 0 var(--honey-deep); }
+
+  footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--mist); font-size: .88rem; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  footer a { color: var(--mist); }
+
+  @media (max-width: 860px) {
+    header img { height: 30px; }
+    .lang a { padding: 5px 12px; font-size: .85rem; }
+    .hero .wrap { padding-top: 36px; padding-bottom: 40px; }
+    .hero .label { font-size: .72rem; letter-spacing: .1em; }
+    .hero .head { gap: 16px; } .hero .head img { width: 72px; height: 72px; border-radius: 17px; }
+    .intro { font-size: 1rem; }
+    .glance { grid-template-columns: 1fr; gap: 10px; margin-top: 24px; }
+    .doc { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-top: 32px; padding-bottom: 56px; }
+    .toc { position: static; }
+    article h2 { font-size: 1.35rem; }
+    /* Each table row becomes a card. */
+    table, tbody, tr, td { display: block; }
+    table { border: 0; background: none; border-radius: 0; }
+    tr:first-child { display: none; }
+    tr { margin-bottom: 10px; padding: 14px 16px; border-radius: 16px; background: var(--ink-2); border: 1px solid var(--line); }
+    td, td:first-child { width: auto; padding: 0; border: 0; }
+    td:last-child { margin-top: 4px; }
+    .contact { flex-direction: column; align-items: flex-start; padding: 22px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  @media print {
+    header, .toc, .lang, footer { display: none; }
+    html, body, .hero { background: #fff; color: #000; }
+    h1, h2, h3, .glance b, td:first-child, .contact strong { color: #000; }
+    .doc { display: block; }
+  }
+</style>
+<script>
+  // Pick the language before the first paint: the URL fragment first, then the language of the browser.
+  (function () {
+    var root = document.documentElement;
+    function fromHash() {
+      var m = /^#(en|vi)(-|$)/.exec(location.hash);
+      return m ? m[1] : null;
+    }
+    function apply(lang) {
+      root.dataset.lang = lang;
+      root.lang = lang;
+      document.title = lang === "vi" ? "Hue Next Door — Hỗ trợ" : "Hue Next Door — Support";
+    }
+    apply(fromHash() || (/^vi\b/i.test(navigator.language || "") ? "vi" : "en"));
+    window.addEventListener("hashchange", function () {
+      var lang = fromHash();
+      if (!lang) return;
+      apply(lang);
+      var target = document.getElementById(location.hash.slice(1));
+      if (location.hash.length === 3) window.scrollTo(0, 0);
+      else if (target) target.scrollIntoView({ behavior: "instant" });
+    });
+    // A link to one section (for example #vi-3) must open at that section, also in a background tab.
+    document.addEventListener("DOMContentLoaded", function () {
+      var target = location.hash.length > 3 && document.getElementById(location.hash.slice(1));
+      if (target) target.scrollIntoView({ behavior: "instant" });
+    });
+  })();
+</script>
+</head>
+<body>
+<header><div class="wrap">
+  <a href="/"><img src="/assets/logo.png" width="1200" height="321" alt="BuzzinGG Studio"></a>
+  <nav class="lang" aria-label="Language"><a href="#en" lang="en" hreflang="en">English</a><a href="#vi" lang="vi" hreflang="vi">Tiếng Việt</a></nav>
+</div></header>
+
+<!-- ======================= English ======================= -->
+<main id="en" lang="en">
+<div class="hero"><div class="wrap">
+  <div class="head"><img src="/assets/hue-next-door-icon.png" width="512" height="512" alt=""><div><div class="label">Support</div><h1>Hue Next Door</h1><span class="date">We read every email</span></div></div>
+  <p class="intro">Hue Next Door is a color logic puzzle made of cut paper. Here are the answers to common questions. If you do not find your answer, send us an email.</p>
+</div></div>
+<div class="wrap doc">
+  <nav class="toc"><div class="label">On this page</div><ol>
+    <li><a href="#en-1">Contact</a></li>
+    <li><a href="#en-2">How to play</a></li>
+    <li><a href="#en-3">I am stuck</a></li>
+    <li><a href="#en-4">Ads</a></li>
+    <li><a href="#en-5">Progress</a></li>
+    <li><a href="#en-6">Sound, vibration and language</a></li>
+    <li><a href="#en-7">Privacy</a></li>
+  </ol></nav>
+  <article>
+    <section id="en-1">
+      <h2><span class="hex">1</span>Contact</h2>
+      <div class="contact">
+        <p><strong>BuzzinGG Studio</strong>Send us your question or a problem. Please include your phone model and, if you can, a screenshot.</p>
+        <a class="btn" href="mailto:hello@buzzingg.games">hello@buzzingg.games</a>
+      </div>
+    </section>
+    <section id="en-2">
+      <h2><span class="hex">2</span>How to play</h2>
+      <p>There is one rule: two pieces that touch must have different colors.</p>
+      <ul><li>Choose a paper in the tray, then tap a piece to paste it.</li><li>Tap the piece again with the same paper to peel it off.</li><li>A piece with a lock is a given piece. You cannot change its paper.</li></ul>
+      <p>Each puzzle has exactly one solution, so you never need to guess. To see the tutorial again, open Settings, then How to Play.</p>
+    </section>
+    <section id="en-3">
+      <h2><span class="hex">3</span>I am stuck</h2>
+      <p>Tap Hint. The first hint shows one piece and the reason. Tap Hint again, and the game pastes that piece for you. The hints have no limit.</p>
+    </section>
+    <section id="en-4">
+      <h2><span class="hex">4</span>Ads</h2>
+      <p>The game is free and shows an ad from time to time. An ad can show only after you complete a puzzle. There are no ads during a puzzle and no banners.</p>
+      <p>If an ad does not close, close the game and open it again. The puzzle that you completed stays in your notebook. Then send us an email with a picture of the ad, so we can block it.</p>
+    </section>
+    <section id="en-5">
+      <h2><span class="hex">5</span>Progress</h2>
+      <p>The game saves your progress on your phone after each move. There is no account, and the progress does not go to a different phone.</p>
+      <p>If you remove the game, you can lose your progress. We do not have a copy, so we cannot give it back.</p>
+    </section>
+    <section id="en-6">
+      <h2><span class="hex">6</span>Sound, vibration and language</h2>
+      <ul><li>Open Settings to change the sound, the music, the vibration and the language.</li><li>If there is no vibration, look at the vibration settings of your phone also.</li><li>The game has 7 languages: English, Vietnamese, German, Spanish, Portuguese, Japanese and Korean.</li></ul>
+    </section>
+    <section id="en-7">
+      <h2><span class="hex">7</span>Privacy</h2>
+      <p>We do not collect your name or your email in the game. The <a href="/hue-next-door/privacy/#en">privacy policy</a> tells you which data the ads use.</p>
+    </section>
+  </article>
+</div>
+</main>
+
+<main id="vi" lang="vi">
+<div class="hero"><div class="wrap">
+  <div class="head"><img src="/assets/hue-next-door-icon.png" width="512" height="512" alt=""><div><div class="label">Hỗ trợ</div><h1>Hue Next Door</h1><span class="date">Chúng tôi đọc mọi email</span></div></div>
+  <p class="intro">Hue Next Door là game câu đố tô màu làm từ giấy cắt dán. Trang này trả lời các câu hỏi thường gặp. Nếu không thấy câu trả lời, bạn hãy gửi email cho chúng tôi.</p>
+</div></div>
+<div class="wrap doc">
+  <nav class="toc"><div class="label">Trong trang này</div><ol>
+    <li><a href="#vi-1">Liên hệ</a></li>
+    <li><a href="#vi-2">Cách chơi</a></li>
+    <li><a href="#vi-3">Tôi bị bí</a></li>
+    <li><a href="#vi-4">Quảng cáo</a></li>
+    <li><a href="#vi-5">Tiến độ</a></li>
+    <li><a href="#vi-6">Âm thanh, rung và ngôn ngữ</a></li>
+    <li><a href="#vi-7">Quyền riêng tư</a></li>
+  </ol></nav>
+  <article>
+    <section id="vi-1">
+      <h2><span class="hex">1</span>Liên hệ</h2>
+      <div class="contact">
+        <p><strong>BuzzinGG Studio</strong>Bạn hãy gửi câu hỏi hoặc lỗi bạn gặp. Nhớ ghi dòng máy và kèm ảnh chụp màn hình nếu có.</p>
+        <a class="btn" href="mailto:hello@buzzingg.games">hello@buzzingg.games</a>
+      </div>
+    </section>
+    <section id="vi-2">
+      <h2><span class="hex">2</span>Cách chơi</h2>
+      <p>Game chỉ có một luật: hai mảnh kề nhau phải khác màu.</p>
+      <ul><li>Chọn một màu giấy ở khay, rồi chạm vào một mảnh để dán.</li><li>Chạm lại bằng cùng màu để bóc giấy ra.</li><li>Mảnh có ổ khoá là mảnh cho sẵn. Bạn không đổi được giấy của nó.</li></ul>
+      <p>Mỗi tranh có đúng một lời giải, nên bạn không cần đoán. Để xem lại hướng dẫn, mở Cài đặt, rồi mở Cách chơi.</p>
+    </section>
+    <section id="vi-3">
+      <h2><span class="hex">3</span>Tôi bị bí</h2>
+      <p>Bấm Gợi ý. Lần đầu, game chỉ ra một mảnh và lý do. Bấm lần nữa để game dán giúp mảnh đó. Số lần gợi ý không giới hạn.</p>
+    </section>
+    <section id="vi-4">
+      <h2><span class="hex">4</span>Quảng cáo</h2>
+      <p>Game miễn phí và thỉnh thoảng có quảng cáo. Quảng cáo chỉ hiện sau khi bạn dán xong một tranh. Không có quảng cáo khi bạn đang giải, và không có banner.</p>
+      <p>Nếu một quảng cáo không đóng được, bạn hãy thoát game rồi mở lại. Tranh vừa xong vẫn còn trong sổ. Sau đó hãy gửi email kèm ảnh của quảng cáo, để chúng tôi chặn nó.</p>
+    </section>
+    <section id="vi-5">
+      <h2><span class="hex">5</span>Tiến độ</h2>
+      <p>Game lưu tiến độ trên máy của bạn sau mỗi bước. Game không có tài khoản, và tiến độ không chuyển sang máy khác.</p>
+      <p>Nếu bạn gỡ game, bạn có thể mất tiến độ. Chúng tôi không có bản sao, nên không khôi phục được.</p>
+    </section>
+    <section id="vi-6">
+      <h2><span class="hex">6</span>Âm thanh, rung và ngôn ngữ</h2>
+      <ul><li>Mở Cài đặt để đổi âm thanh, nhạc, rung và ngôn ngữ.</li><li>Nếu máy không rung, bạn hãy xem cả cài đặt rung của máy.</li><li>Game có 7 ngôn ngữ: Anh, Việt, Đức, Tây Ban Nha, Bồ Đào Nha, Nhật và Hàn.</li></ul>
+    </section>
+    <section id="vi-7">
+      <h2><span class="hex">7</span>Quyền riêng tư</h2>
+      <p>Chúng tôi không thu tên hoặc email của bạn trong game. <a href="/hue-next-door/privacy/#vi">Chính sách quyền riêng tư</a> ghi rõ quảng cáo dùng dữ liệu nào.</p>
+    </section>
+  </article>
+</div>
+</main>
+
+<footer><div class="wrap"><span>© 2026 BuzzinGG Studio</span><span><a href="/">buzzingg.games</a></span></div></footer>
+</body>
+</html>
